@@ -1,12 +1,13 @@
-## Hello! I'm Dolisy 
+<div align="center">
+  <img src="./ascii-video.webp" alt="ASCII Video" width="100%" />
+  <p>I'm a cs student, currently learning golang. Practice makes perfect, so lets work smart and hard >< </p>
+</div>
 
-I'm a cs student, currently learning golang. Practice makes perfect, so lets work smart and hard >< 
-
-<div>
+<div align="center">
   <a href="https://beacons.ai/dolisyyurni"></a>
-  <img align="center" src="https://streak-stats.demolab.com/?user=dolisyyurni&theme=radical&hide_border=false" alt="dolisyyurni" height="150" />
+  <img align="center" src="https://streak-stats.demolab.com/?user=dolisyyurni&theme=blue-green&hide_border=false" alt="dolisy's commit streak" height="150" />
   &nbsp;&nbsp;
-  <img align="center" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dolisyyurni&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="dolisyyurni" height="150"/>
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dolisyyurni&theme=blue-green&hide_border=false&layout=compact" alt="dolisy's top lang" height="150"/>
 </div>
 
 ### 💻 Tech Stack:
