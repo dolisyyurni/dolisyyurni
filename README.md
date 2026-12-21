@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./ascii-video.webp" alt="ASCII Video" width="100%" />
-  <p>I'm a cs student, currently learning golang. Practice makes perfect, so lets work smart and hard >< </p>
+  <p>just a cs student learning golang, lowkey love painting more than coding</p>
 </div>
 
 <div align="center">
