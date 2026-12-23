@@ -5,9 +5,9 @@
 
 <div align="center">
   <a href="https://beacons.ai/dolisyyurni"></a>
-  <img align="center" src="https://streak-stats.demolab.com/?user=dolisyyurni&theme=blue-green&hide_border=false" alt="dolisy's commit streak" height="150" />
+  <img align="center" src="https://streak-stats.demolab.com/?user=dolisyyurni&theme=blue-green&hide_border=false&count_private=true" alt="dolisy's commit streak" height="150" />
   &nbsp;&nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dolisyyurni&theme=blue-green&hide_border=false&layout=compact" alt="dolisy's top lang" height="150"/>
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dolisyyurni&theme=blue-green&hide_border=false&layout=compact&count_private=true" alt="dolisy's top lang" height="150"/>
 </div>
 
 ### 💻 Tech Stack:
