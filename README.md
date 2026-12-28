@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./ascii-video.webp" alt="ASCII Video" width="100%" />
-  <p>I'm a 3<sup>rd</sup> year cs student, currently learning golang</p>
+  <p>I'm a 3<sup>rd</sup> year cs student, currently learning golang. Vibe over slope.</p>
 </div>
 
 <div align="center">
