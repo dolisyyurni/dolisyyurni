@@ -28,7 +28,7 @@
   <a href="https://www.leetcode.com/_dolisy"><img src="https://img.shields.io/badge/LeetCode-30363D?style=for-the-badge&logo=LeetCode&logoColor=" target="_blank" height="20"></a>
   <a href="https://www.linkedin.com/in/dolisy-febriani-yurni/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" height="20"></a>
   <a href="mailto:yurnidolisy@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" height="20"></a>
-  <a href="https://instagram.com/dolisyuu" target="_blank"><img src="https://img.shields.io/badge/-Instagram-30363D?style=for-the-badge&logo=instagram&logoColor=white" target="_blank" height="20"></a>
+  <a href="https://instagram.com/dolisyu" target="_blank"><img src="https://img.shields.io/badge/-Instagram-30363D?style=for-the-badge&logo=instagram&logoColor=white" target="_blank" height="20"></a>
 </div>
 
 <div align="center">
