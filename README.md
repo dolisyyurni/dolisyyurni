@@ -7,7 +7,7 @@
   <a href="https://beacons.ai/dolisyyurni"></a>
   <img align="center" src="https://streak-stats.demolab.com/?user=dolisyyurni&theme=blue-green&hide_border=false&count_private=true" alt="dolisy's commit streak" height="110" />
   &nbsp;&nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dolisyyurni&theme=blue-green&hide_border=false&layout=compact&count_private=true" alt="dolisy's top lang" height="110"/>
+  <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dolisyyurni&layout=compact&theme=blue-green&hide_border=false&count_private=true" alt="dolisy's top lang" height="110"/>
 </div>
 
 ### 💻 Tech Stack:
